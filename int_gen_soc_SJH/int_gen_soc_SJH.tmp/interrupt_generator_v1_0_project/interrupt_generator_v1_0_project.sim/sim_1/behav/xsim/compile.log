@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "c:/Users/pog12/Documents/school/520/int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/interrupt_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module interrupt_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "c:/Users/pog12/Documents/school/520/int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/interrupt_generator_v1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module interrupt_generator_v1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "c:/Users/pog12/Documents/school/520/int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/interrupt_generator_v1_0_S00_AXI.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module interrupt_generator_v1_0_S00_AXI
+INFO: [VRFC 10-2263] Analyzing Verilog file "c:/Users/pog12/Documents/school/520/int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/tb_interrupt_generator_v1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_interrupt_generator_v1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "c:/Users/pog12/Documents/school/520/int_gen_soc_SJH/int_gen_soc_SJH.tmp/interrupt_generator_v1_0_project/interrupt_generator_v1_0_project.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

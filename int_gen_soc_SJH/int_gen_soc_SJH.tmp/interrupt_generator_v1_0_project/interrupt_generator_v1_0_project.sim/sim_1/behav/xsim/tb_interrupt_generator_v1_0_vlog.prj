@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../../int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/interrupt_generator.v" \
+"../../../../../../../int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/interrupt_generator_v1_0.v" \
+"../../../../../../../int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/interrupt_generator_v1_0_S00_AXI.v" \
+"../../../../../../../int_gen_SJH/ip_repo/interrupt_generator_1_0/hdl/tb_interrupt_generator_v1_0.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

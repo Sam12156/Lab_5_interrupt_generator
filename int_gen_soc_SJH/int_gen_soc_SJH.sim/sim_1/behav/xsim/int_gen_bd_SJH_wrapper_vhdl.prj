@@ -1,0 +1,6 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../int_gen_soc_SJH.ip_user_files/bd/int_gen_bd_SJH/ip/int_gen_bd_SJH_rst_ps7_0_50M_0/sim/int_gen_bd_SJH_rst_ps7_0_50M_0.vhd" \
+
+# Do not sort compile order
+nosort

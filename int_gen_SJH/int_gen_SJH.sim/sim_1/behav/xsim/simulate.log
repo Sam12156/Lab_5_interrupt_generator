@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+[180 ns] Test 1: sig_in high 5 clocks, int_en = 1
+[440 ns] Test 2: sig_in high 5 clocks, int_en = 0
+[700 ns] Test 3: int_out stays high until int_clr
+ALL TESTS PASSED
+$finish called at time : 1180 ns : File "C:/Users/pog12/Documents/school/520/int_gen_SJH/int_gen_SJH.srcs/sim_1/new/tb_interrupt_generator.v" Line 131

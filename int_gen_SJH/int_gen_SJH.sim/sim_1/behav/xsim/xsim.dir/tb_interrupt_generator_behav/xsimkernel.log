@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_interrupt_generator_behav/xsimk.exe -simmode gui -wdb tb_interrupt_generator_behav.wdb -simrunnum 0 -socket 28157
+Design successfully loaded
+Design Loading Memory Usage: 9740 KB (Peak: 9740 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 10448 KB (Peak: 10448 KB)
+Simulation CPU Usage: 77 ms

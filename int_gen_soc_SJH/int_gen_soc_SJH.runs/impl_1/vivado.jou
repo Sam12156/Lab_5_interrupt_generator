@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Sun Dec 13 19:34:41 2026
+# Process ID: 48056
+# Current directory: C:/Users/pog12/Documents/school/520/int_gen_soc_SJH/int_gen_soc_SJH.runs/impl_1
+# Command line: vivado.exe -log int_gen_bd_SJH_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source int_gen_bd_SJH_wrapper.tcl -notrace
+# Log file: C:/Users/pog12/Documents/school/520/int_gen_soc_SJH/int_gen_soc_SJH.runs/impl_1/int_gen_bd_SJH_wrapper.vdi
+# Journal file: C:/Users/pog12/Documents/school/520/int_gen_soc_SJH/int_gen_soc_SJH.runs/impl_1\vivado.jou
+# Running On: Noctis_Win11, OS: Windows, CPU Frequency: 3700 MHz, CPU Physical cores: 12, Host memory: 68629 MB
+#-----------------------------------------------------------
+source int_gen_bd_SJH_wrapper.tcl -notrace
