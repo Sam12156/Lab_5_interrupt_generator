@@ -10,10 +10,10 @@ Base address: `0x43C0_0000`
 |---|---|---|---|
 | `0x00` | FPGA_REV_REG | RO | FPGA revision, reads `0x5200_0004` |
 | `0x04` | INT_EN_REG | RW | Bit 0: interrupt enable |
-| `0x08` | INT_CLR_REG | WO | Bit 0: write 1 to clear the interrupt (one-clock pulse, self-clears) |
+| `0x08` | INT_CLR_REG | WO | Bit 0: write 1 to clear the interrupt |
 | `0x0C` | INT_STAT_REG | RO | Bit 0: current value of `int_out` |
-| `0x10` | GEN_INT_REG | WO | Bit 0: write 1 to generate an event (one-clock pulse, self-clears) |
-| `0x14` | SW_RST_REG | WO | Bit 0: software reset (defined in the lab spec) |
+| `0x10` | GEN_INT_REG | WO | Bit 0: write 1 to generate an event |
+| `0x14` | SW_RST_REG | WO | Bit 0: software reset |
 
 Unused and reserved bits read as 0.
 
