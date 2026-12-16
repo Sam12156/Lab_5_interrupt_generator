@@ -1,20 +1,3 @@
-/******************************************************************************
- * ECE 520/L - Lab 5: Interrupt Generator
- * Task 6.1 - Menu-driven test program for the Interrupt Generator AXI IP
- *
- * Commands (serial terminal, 115200 baud):
- *   1 - Generate an interrupt (write GEN_INT_REG)
- *   2 - Enable interrupts     (INT_EN_REG = 1)
- *   3 - Disable interrupts    (INT_EN_REG = 0)
- *   4 - Clear interrupt       (write INT_CLR_REG)
- *   5 - Print registers and interrupt count
- *   6 - Clear the interrupt counter
- *   h - Display the menu
- *
- * The ISR increments the interrupt counter, prints a message, and clears the
- * interrupt through INT_CLR_REG.
- ******************************************************************************/
-
 #include <stdio.h>
 #include <stdint.h>
 #include "platform.h"
@@ -44,7 +27,7 @@
 static XScuGic IntcInst;
 static volatile uint32_t g_interrupt_count = 0;
 
-/* ------------------------- Register access helpers ------------------------ */
+//Register access
 
 static inline void IntrGen_WriteReg(uint32_t offset, uint32_t value)
 {
@@ -97,7 +80,7 @@ static void PrintMenu(void)
     xil_printf("====================================\r\n");
 }
 
-/* ------------------------- Interrupt service routine ---------------------- */
+//Interrupt service routine
 
 static void IntrGen_Isr(void *CallbackRef)
 {
@@ -109,13 +92,12 @@ static void IntrGen_Isr(void *CallbackRef)
 
     PrintRegisters();
 
-    /* Clear int_out so the level-triggered interrupt is released */
     IntrGen_ClearInterrupt();
 
     xil_printf("ISR: Interrupt clear command issued.\r\n\n");
 }
 
-/* ------------------------- GIC setup -------------------------------------- */
+// GIC setup 
 
 static int SetupInterruptSystem(XScuGic *IntcInstancePtr)
 {
@@ -176,7 +158,6 @@ int main(void)
 
     xil_printf("[Offset: 0x%02X] FPGA_REV_REG = 0x%08X\r\n", FPGA_REV_REG, (uint32_t)IntrGen_ReadReg(FPGA_REV_REG));
 
-    /* Start from a known state: interrupts disabled, nothing pending */
     IntrGen_DisableInterrupt();
     IntrGen_ClearInterrupt();
     g_interrupt_count = 0;
@@ -187,7 +168,6 @@ int main(void)
     {
         xil_printf("Enter command: ");
 
-        /* Wait for a key, ignoring Enter */
         do
         {
             cmd = inbyte();
@@ -199,7 +179,6 @@ int main(void)
             case '1':
                 xil_printf("Generating interrupt...\r\n");
                 IntrGen_GenerateInterrupt();
-                /* If int_en is 1, the ISR runs and prints its messages here */
                 break;
 
             case '2':

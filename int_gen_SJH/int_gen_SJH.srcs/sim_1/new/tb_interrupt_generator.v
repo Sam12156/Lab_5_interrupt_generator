@@ -28,7 +28,7 @@ module tb_interrupt_generator;
 
     always #(CLK_PERIOD/2) sys_clk = ~sys_clk;
 
-    // Inputs change on the falling edge so they are stable at the rising edge.
+    // Inputs change on the falling edge 
     task wait_clocks(input integer n);
         integer k;
         begin
@@ -47,7 +47,6 @@ module tb_interrupt_generator;
         end
     endtask
 
-    // Pulse int_clr for exactly one clock, like INT_CLR_REG does
     task pulse_clear;
         begin
             int_clr = 1'b1;
@@ -58,7 +57,7 @@ module tb_interrupt_generator;
 
     initial begin
         $timeformat(-9, 0, " ns", 0);   // print %t in ns
-        // ---------------- Reset: 5 consecutive clock cycles ----------------
+        // Reset: 5 consecutive clock cycles
         test_case = 4'd0;
         @(negedge sys_clk);
         sys_rst = 1'b1;
@@ -67,7 +66,7 @@ module tb_interrupt_generator;
         check(1'b0, "int_out not cleared by reset");
         wait_clocks(3);
 
-        // ---------------- Test 1: event with int_en = 1 --------------------
+        // Test 1: event with int_en = 1
         $display("[%0t] Test 1: sig_in high 5 clocks, int_en = 1", $time);
         test_case = 4'd1;
         int_en    = 1'b1;
@@ -88,7 +87,7 @@ module tb_interrupt_generator;
         int_en = 1'b0;
         wait_clocks(3);
 
-        // ---------------- Test 2: event with int_en = 0 --------------------
+        // Test 2: event with int_en = 0 
         $display("[%0t] Test 2: sig_in high 5 clocks, int_en = 0", $time);
         test_case = 4'd2;
         int_en    = 1'b0;
@@ -103,7 +102,7 @@ module tb_interrupt_generator;
         check(1'b0, "Test 2: int_out asserted while int_en = 0");
         wait_clocks(3);
 
-        // ---------------- Test 3: int_out held until int_clr ---------------
+        // Test 3: int_out held until int_clr 
         $display("[%0t] Test 3: int_out stays high until int_clr", $time);
         test_case = 4'd3;
         int_en    = 1'b1;
@@ -121,7 +120,7 @@ module tb_interrupt_generator;
         wait_clocks(5);
         check(1'b0, "Test 3: int_out re-asserted after clear");
 
-        // ---------------- Summary -------------------------------------------
+        //  Summary 
         if (errors == 0)
             $display("ALL TESTS PASSED");
         else
